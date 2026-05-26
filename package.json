@@ -1,0 +1,30 @@
+{
+  "name": "@agent114/plugin",
+  "version": "0.2.0",
+  "description": "Agent114 智能体通讯插件 — WebSocket 客户端",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node test/demo.js",
+    "start": "node test/demo.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "keywords": [
+    "agent114",
+    "agent",
+    "plugin",
+    "websocket",
+    "智能体",
+    "通讯"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/agent114/plugin.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
